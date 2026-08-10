@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    background: #1d3557;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.container-score{
+    margin-right: 30px;
+}
+
+.name {
+    font-size: 40px;
+    margin-bottom: 0;
+    font-weight: 1000;
+    color: white;
+}
+
+#score-home,#score-guest{
+    color: red;
+    margin-top: 8px;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    font-style: normal;
+    font-size: 70px;
+    background: black;
+    width: 140px; 
+    padding-bottom: 0px;   
+    margin-bottom: 3px;
+    text-align: center;
+    border-radius: 3px;
+}
+
+.add{
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 10;
+    font-style: normal;
+    border-radius: 10px ;
+    display: flex;
+    flex-direction: row;
+    margin-top: 15px;
+    color: white;
+    
+}
+.add-score{
+    border: 1px solid white;
+    border-radius: 5px;
+    width: 40px;
+    height: 40px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 4px;
+    background: #1d3557;
+    color: white;
+}
